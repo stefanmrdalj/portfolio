@@ -1,7 +1,15 @@
-import "./App.css";
+import "./App.scss";
+import HomePage from "./components/homePage";
+import { BrowserRouter } from "react-router-dom";
 
 const App = () => {
-  return <div className="App"></div>;
+  return (
+    <BrowserRouter>
+      <div className="App">
+        <HomePage />
+      </div>
+    </BrowserRouter>
+  );
 };
 
 export default App;

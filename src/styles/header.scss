@@ -1,0 +1,38 @@
+@use "./colors.scss" as *;
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 2rem 5rem;
+  color: $white;
+
+  font-weight: 700;
+
+  .header-name {
+    font-size: 23px;
+  }
+
+  .header-links {
+    display: flex;
+    align-items: center;
+    a {
+      margin-left: 30px;
+      text-decoration: none;
+      font-size: 20px;
+      color: $white;
+    }
+
+    img {
+      width: 25px;
+      height: 25px;
+      margin-left: 30px;
+      margin-bottom: 5px;
+      filter: brightness(0) invert(1);
+
+      &:hover {
+        cursor: pointer;
+      }
+    }
+  }
+}
